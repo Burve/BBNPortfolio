@@ -111,6 +111,19 @@ export const content: SiteContent = {
         hackernoon: 'https://hackernoon.com/a-latex-template-for-fiction-writers-that-keeps-every-draft-original-edited',
       },
     },
+    {
+      id: 5,
+      title: 'Four Workflows That Turn AI Art From Random to Precise',
+      description:
+        'Stop settling for average AI art. Learn four workflows, from prompts to pro edits, to control composition, keep characters consistent, and boost image quality.',
+      tags: ['AI Image Generation', 'Reference Images', 'Image Composition', 'Post Processing'],
+      links: {
+        substack: 'https://www.burvebroadcastnetwork.co.uk/p/lab-notes-you-are-doing-ai-images',
+        devto: 'https://dev.to/burvestorylab/you-are-doing-ai-images-wrong-12po',
+        medium: 'https://medium.com/@bbn_45411/you-are-doing-ai-images-wrong-41f1cbee6e96',
+        hackernoon: 'https://hackernoon.com/four-workflows-that-turn-ai-art-from-random-to-precise',
+      },
+    },
   ],
 
   projects: [
@@ -133,6 +146,16 @@ export const content: SiteContent = {
       url: 'https://www.royalroad.com/profile/802029/fictions',
       cta: 'Read on Royal Road',
       badge: 'Fiction',
+    },
+    {
+      id: 'comics',
+      type: 'fiction',
+      title: 'Comics on Gumroad',
+      description:
+        'Original comics releases — serialized and stand alone stories.',
+      url: 'https://burve.app/r1/gc',
+      cta: 'Get on Gumroad',
+      badge: 'Comics',
     },
     {
       id: 'skool',
